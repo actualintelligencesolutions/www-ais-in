@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Products | Actual Intelligence Solutions",
+    "description": "Explore Bill2QR, a simple Android billing and UPI payment product built for small business owners, shopkeepers, and service providers."
+  },
+  "hero": {
+    "eyebrow": "Products",
+    "title": "Practical products built for real business use.",
+    "description": "Our first product is Bill2QR, a simple billing calculator that helps small businesses create bills faster, capture customer details, and collect UPI payments without complexity."
+  },
+  "pillarsIntro": {
+    "eyebrow": "Featured product",
+    "title": "Bill2QR is designed to keep daily billing fast, clear, and lightweight.",
+    "description": "It combines billing and payment collection in one flow so small businesses can spend less time on calculations and more time serving customers."
+  },
+  "useCases": {
+    "eyebrow": "Why Bill2QR",
+    "title": "The everyday problems Bill2QR helps solve.",
+    "description": "Bill2QR is built to remove friction from billing and payment collection for small businesses that need speed and simplicity.",
+    "items": [
+      {
+        "title": "Save time at the billing counter",
+        "description": "Perform quick bill calculations and move straight to payment collection without switching between multiple tools."
+      },
+      {
+        "title": "Reduce manual mistakes",
+        "description": "Keep customer name, UPI ID, and billing details together so everyday transactions stay more accurate and organized."
+      },
+      {
+        "title": "Collect payments faster",
+        "description": "Launch Google Pay, PhonePe, Paytm, or other UPI apps instantly and share the bill through WhatsApp, SMS, or any other app."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start using Bill2QR to make daily billing simpler.",
+    "description": "Bill2QR is made for retail shops, small traders, service providers, and freelancers who want a faster path from bill to payment.",
+    "primaryAction": {
+      "label": "Talk to Us",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "View Bill2QR",
+      "href": "/products/bill2qr"
+    }
+  }
+}

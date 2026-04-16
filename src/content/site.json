@@ -1,0 +1,50 @@
+{
+  "brand": {
+    "name": "Actual Intelligence Solutions",
+    "tagline": "Practical software for growing businesses."
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "Products", "path": "/products" },
+    { "label": "About", "path": "/about" },
+    { "label": "FAQ", "path": "/faq" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "footer": {
+    "blurb": "We design and build practical digital products that help small and medium businesses run with less friction and more confidence.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "Products", "path": "/products" },
+          { "label": "About Us", "path": "/about" },
+          { "label": "FAQ", "path": "/faq" }
+        ]
+      },
+      {
+        "title": "Trust",
+        "links": [
+          { "label": "Privacy Policy", "path": "/privacy" },
+          { "label": "Terms & Conditions", "path": "/terms" },
+          { "label": "Contact", "path": "/contact" }
+        ]
+      }
+    ],
+    "meta": {
+      "email": "hello@actualintelligencesolutions.com",
+      "location": "Placeholder City, Placeholder Country"
+    }
+  },
+  "contactCta": {
+    "title": "Build something simpler, faster, and easier to trust.",
+    "description": "Tell us what is slowing your business down. We will help you shape the right product, workflow, or integration path.",
+    "primaryAction": {
+      "label": "Start a Conversation",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "Explore Products",
+      "href": "/products"
+    }
+  }
+}

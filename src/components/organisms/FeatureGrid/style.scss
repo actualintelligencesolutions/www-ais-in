@@ -1,0 +1,16 @@
+@use '../../../styles/tokens' as *;
+
+.feature-grid {
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.2rem;
+  }
+
+  @media (max-width: 960px) {
+    &__items {
+      grid-template-columns: 1fr;
+    }
+  }
+}

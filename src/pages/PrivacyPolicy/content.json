@@ -1,0 +1,34 @@
+{
+  "seo": {
+    "title": "Privacy Policy | Actual Intelligence Solutions",
+    "description": "Placeholder privacy policy structure for Actual Intelligence Solutions, designed for easy replacement with final legal copy."
+  },
+  "legal": {
+    "eyebrow": "Privacy Policy",
+    "title": "How placeholder visitor and contact data should be treated.",
+    "intro": "This privacy policy is scaffolded as a well-structured placeholder. Replace it with final legal language before launch, while keeping the same section-based content model.",
+    "sections": [
+      {
+        "heading": "Information We Collect",
+        "body": [
+          "We may collect contact details, inquiry information, and product interest details submitted through forms or direct communication.",
+          "We may also collect basic technical data needed to operate and improve the website experience."
+        ]
+      },
+      {
+        "heading": "How We Use Information",
+        "body": [
+          "Information may be used to respond to inquiries, evaluate business fit, improve services, and communicate relevant updates.",
+          "We do not position this placeholder copy as final legal advice or final compliance language."
+        ]
+      },
+      {
+        "heading": "Data Handling and Updates",
+        "body": [
+          "Final retention, processing, third-party service usage, and compliance language should be reviewed and replaced before production launch.",
+          "This structure is designed so legal updates remain content-driven rather than embedded in hardcoded layouts."
+        ]
+      }
+    ]
+  }
+}

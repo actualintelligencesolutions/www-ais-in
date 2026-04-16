@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "Contact | Actual Intelligence Solutions",
+    "description": "Get in touch to discuss Bill2QR and other practical software products for your business."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us where the friction is in your business.",
+    "description": "This page uses structured placeholders so real contact details, scheduling links, and operational notes can be swapped in later without changing the layout.",
+    "methods": [
+      {
+        "title": "Email",
+        "value": "hello@actualintelligencesolutions.com",
+        "note": "Use this as the primary inbound contact placeholder."
+      },
+      {
+        "title": "Response Window",
+        "value": "Within 1 to 2 business days",
+        "note": "A simple expectation setter for early-stage inquiries."
+      },
+      {
+        "title": "Location",
+        "value": "Placeholder City, Placeholder Country",
+        "note": "Replace this later with the preferred business or service region."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prefer to start from the product side?",
+    "description": "You can explore the products first and come back once you know which one feels closest to your business.",
+    "primaryAction": {
+      "label": "Explore Products",
+      "href": "/products"
+    },
+    "secondaryAction": {
+      "label": "View Bill2QR",
+      "href": "/products/bill2qr"
+    }
+  }
+}

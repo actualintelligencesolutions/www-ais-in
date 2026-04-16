@@ -1,0 +1,66 @@
+{
+  "hero": {
+    "panelTitle": "Included product themes",
+    "primaryAction": {
+      "label": "Start a Project Conversation",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "Back to Products",
+      "href": "/products"
+    }
+  },
+  "capabilities": {
+    "eyebrow": "Smart Booking System",
+    "title": "A booking product that supports the full customer journey, not just the calendar.",
+    "description": "This example product page shows how an individual product can be positioned within the broader platform architecture while still reusing the same section system.",
+    "items": [
+      {
+        "eyebrow": "Scheduling",
+        "title": "Availability and booking flows built for less back-and-forth",
+        "description": "Present services, time slots, and booking steps in a cleaner way so customers can move from interest to confirmation faster."
+      },
+      {
+        "eyebrow": "Payments",
+        "title": "Payment-enabled flows that reduce drop-off",
+        "description": "Connect deposits, full payments, and confirmation steps into the booking experience without making it feel operationally heavy."
+      },
+      {
+        "eyebrow": "Operations",
+        "title": "Admin visibility for teams behind the scenes",
+        "description": "Give the business a simple view of upcoming bookings, customer context, scheduling constraints, and booking-related actions."
+      }
+    ]
+  },
+  "useCases": {
+    "eyebrow": "Best-fit scenarios",
+    "title": "Where this product model creates the most value.",
+    "description": "The same product pattern can later support sub-pages, pricing layers, feature variations, and industry-specific versions.",
+    "items": [
+      {
+        "title": "Local service operators",
+        "description": "For businesses that need customers to self-book while keeping scheduling manageable and professional."
+      },
+      {
+        "title": "Consultants and specialists",
+        "description": "For teams that want better appointment flow, reminders, and customer clarity without adding enterprise complexity."
+      },
+      {
+        "title": "Growing businesses with fragmented booking processes",
+        "description": "For operators currently juggling forms, chat threads, manual payment follow-up, and scattered calendar management."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Want this product model adapted to your business?",
+    "description": "We can tailor the right combination of scheduling, payments, integrations, and admin tooling around your actual workflow.",
+    "primaryAction": {
+      "label": "Talk About Your Workflow",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "Explore Products",
+      "href": "/products"
+    }
+  }
+}

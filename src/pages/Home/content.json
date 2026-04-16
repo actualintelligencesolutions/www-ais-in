@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Actual Intelligence Solutions | Practical Software for Growing Businesses",
+    "description": "Actual Intelligence Solutions builds practical digital products for growing businesses, including Bill2QR for simple billing and UPI payments."
+  },
+  "hero": {
+    "eyebrow": "Product-first software partner",
+    "title": "Build business software that feels simple from day one.",
+    "description": "Actual Intelligence Solutions creates practical digital products for growing businesses. Bill2QR, our first product, helps small business owners calculate bills quickly, add customer details, and collect UPI payments with less friction.",
+    "primaryAction": {
+      "label": "Explore Products",
+      "href": "/products"
+    },
+    "secondaryAction": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "panelLabel": "Why small businesses choose simple, practical products",
+    "stats": [
+      { "value": "1", "label": "launched product" },
+      { "value": "UPI", "label": "payment-ready flow" },
+      { "value": "Android", "label": "device support" },
+      { "value": "SMB", "label": "business focus" }
+    ]
+  },
+  "valueProps": {
+    "eyebrow": "What makes the offering different",
+    "title": "Clear systems, fewer handoffs, better business flow.",
+    "description": "We design software around what the business actually needs to do, not around unnecessary complexity. The result is a cleaner operator experience, stronger customer journeys, and less manual work.",
+    "items": [
+      {
+        "eyebrow": "Clarity",
+        "title": "Built around real business operations",
+        "description": "We translate messy workflows into simple product flows that are easy to understand, maintain, and evolve."
+      },
+      {
+        "eyebrow": "Speed",
+        "title": "Structured to launch without enterprise drag",
+        "description": "The architecture is modular and content-driven, which makes iteration faster as the product and messaging mature."
+      },
+      {
+        "eyebrow": "Trust",
+        "title": "Designed to feel reliable from the first click",
+        "description": "Clear hierarchy, semantic structure, and practical page flows help visitors understand the product quickly and move with confidence."
+      }
+    ]
+  },
+  "solutions": {
+    "eyebrow": "Featured product",
+    "title": "Bill2QR leads our product lineup for small business billing.",
+    "description": "The platform is ready to grow into a broader product portfolio, starting with Bill2QR as the first practical tool we are bringing to market."
+  },
+  "process": {
+    "eyebrow": "Execution model",
+    "title": "Product-minded delivery without bloated process.",
+    "description": "The experience is intentionally simple: understand the friction, shape the product, and build the smallest reliable version that creates leverage.",
+    "items": [
+      {
+        "title": "Map the workflow",
+        "description": "We identify the operational bottlenecks, customer friction points, and handoff gaps that software should solve."
+      },
+      {
+        "title": "Shape the product path",
+        "description": "We turn those needs into a clearer product structure, focused features, and a scalable system for future growth."
+      },
+      {
+        "title": "Launch with room to grow",
+        "description": "We keep the foundation modular so new pages, features, and product lines can be added with minimal rework."
+      }
+    ]
+  },
+  "faqPreview": {
+    "eyebrow": "Early questions",
+    "title": "What prospective clients usually want to know first.",
+    "description": "A compact set of answers that lowers friction before a conversation starts.",
+    "items": [
+      {
+        "question": "Do you only build custom projects?",
+        "answer": "No. We support custom development where needed, but the long-term direction is productized solutions that can be tailored without rebuilding everything from scratch."
+      },
+      {
+        "question": "What kinds of businesses are the best fit?",
+        "answer": "Small to medium businesses, especially retailers, traders, freelancers, and service-based operators that need faster billing, payments, or cleaner workflows."
+      },
+      {
+        "question": "Can this grow into multiple products later?",
+        "answer": "Yes. The website and content model are designed for a multi-product future, so additional products and detail pages can be added with minimal UI rewrites."
+      }
+    ]
+  },
+  "cta": {
+    "title": "The right software should reduce friction, not add another layer.",
+    "description": "If your business is still relying on manual workarounds, disconnected tools, or confusing customer flows, we can help you shape a cleaner system.",
+    "primaryAction": {
+      "label": "Start with Contact",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "Read About Us",
+      "href": "/about"
+    }
+  }
+}

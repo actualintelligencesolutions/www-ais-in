@@ -1,0 +1,40 @@
+@use '../../../styles/tokens' as *;
+@use '../../../styles/mixins' as *;
+
+.button {
+  @include interactive-lift;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: $radius-pill;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease,
+    color 180ms ease, box-shadow 180ms ease;
+
+  &--primary {
+    background: $color-text;
+    color: $color-surface;
+    box-shadow: $shadow-soft;
+  }
+
+  &--secondary {
+    background: rgba($color-ink, 0.06);
+    border-color: rgba($color-ink, 0.1);
+    color: $color-text;
+  }
+
+  &--ghost {
+    color: $color-text;
+    background: transparent;
+  }
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}

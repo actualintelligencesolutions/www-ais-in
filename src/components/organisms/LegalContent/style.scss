@@ -1,0 +1,33 @@
+@use '../../../styles/tokens' as *;
+
+.legal-content {
+  &__shell {
+    display: grid;
+    gap: 2.5rem;
+  }
+
+  &__sections {
+    display: grid;
+    gap: 2rem;
+    max-width: 52rem;
+
+    article {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    h2,
+    p {
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+    }
+
+    p {
+      color: $color-muted;
+      line-height: 1.8;
+    }
+  }
+}

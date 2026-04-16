@@ -1,0 +1,41 @@
+@use '../../../styles/tokens' as *;
+@use '../../../styles/mixins' as *;
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(18px);
+  background: rgba($color-page, 0.82);
+  border-bottom: 1px solid rgba($color-ink, 0.06);
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 5.5rem;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  @include respond-down(md) {
+    &__inner {
+      flex-wrap: wrap;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    &__nav {
+      order: 3;
+      width: 100%;
+      justify-content: space-between;
+      overflow-x: auto;
+      padding-bottom: 0.2rem;
+    }
+  }
+}

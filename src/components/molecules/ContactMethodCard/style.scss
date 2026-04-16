@@ -1,0 +1,26 @@
+@use '../../../styles/tokens' as *;
+
+.contact-method-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  border: 1px solid rgba($color-ink, 0.08);
+  border-radius: $radius-lg;
+  background: rgba($color-surface, 0.82);
+
+  h3,
+  p,
+  span {
+    margin: 0;
+  }
+
+  p {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+
+  span {
+    color: $color-muted;
+    line-height: 1.6;
+  }
+}

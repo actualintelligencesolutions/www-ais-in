@@ -1,0 +1,30 @@
+@use '../../../styles/tokens' as *;
+
+.nav-link-item {
+  position: relative;
+  color: $color-muted;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 180ms ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 -0.35rem;
+    height: 2px;
+    border-radius: 999px;
+    background: $color-accent-strong;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 180ms ease;
+  }
+
+  &:hover,
+  &--active {
+    color: $color-text;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+}

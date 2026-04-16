@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "About Us | Actual Intelligence Solutions",
+    "description": "Learn how Actual Intelligence Solutions approaches practical software, productized systems, and SMB-focused digital delivery."
+  },
+  "hero": {
+    "eyebrow": "About Actual Intelligence Solutions",
+    "title": "We build software that makes operations easier to run and easier to trust.",
+    "description": "Actual Intelligence Solutions exists to turn messy business workflows into clearer digital products. We focus on practical execution, simple product thinking, and software that helps growing businesses move without unnecessary complexity."
+  },
+  "principles": {
+    "eyebrow": "How we think",
+    "title": "The operating principles behind the product direction.",
+    "description": "These principles keep the site and the software aligned with a long-term multi-product strategy.",
+    "items": [
+      {
+        "title": "Practical over performative",
+        "description": "We favor software that solves real operational problems over generic innovation language."
+      },
+      {
+        "title": "Structured for productization",
+        "description": "Even when we support custom needs, we prefer systems that can evolve into repeatable, scalable product patterns."
+      },
+      {
+        "title": "Simple for the buyer and the operator",
+        "description": "The customer-facing experience should feel clear, and the internal team experience should feel manageable."
+      }
+    ]
+  },
+  "cta": {
+    "title": "A clearer product direction starts with understanding the workflow.",
+    "description": "If you know the business problem but not yet the exact software shape, we can help define the right structure.",
+    "primaryAction": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "View Products",
+      "href": "/products"
+    }
+  }
+}

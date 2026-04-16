@@ -1,0 +1,43 @@
+@use '../../../styles/tokens' as *;
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-decoration: none;
+  color: $color-text;
+
+  &__symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 1rem;
+    background:
+      radial-gradient(circle at top left, rgba($color-accent, 0.92), rgba($color-accent-strong, 0.84)),
+      $color-text;
+    color: $color-surface;
+    font-family: $font-display;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    box-shadow: $shadow-soft;
+  }
+
+  &__text {
+    display: grid;
+    gap: 0.1rem;
+
+    strong {
+      font-size: 0.96rem;
+      line-height: 1.1;
+    }
+
+    small {
+      color: $color-muted;
+      font-size: 0.78rem;
+      line-height: 1.1;
+    }
+  }
+}

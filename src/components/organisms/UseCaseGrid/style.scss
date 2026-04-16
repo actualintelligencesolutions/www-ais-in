@@ -1,0 +1,37 @@
+@use '../../../styles/tokens' as *;
+
+.use-case-grid {
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.2rem;
+  }
+
+  article {
+    padding: 1.5rem;
+    border-left: 2px solid rgba($color-accent-strong, 0.45);
+    background: rgba($color-surface, 0.62);
+  }
+
+  h3,
+  p {
+    margin: 0;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    color: $color-muted;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 960px) {
+    &__items {
+      grid-template-columns: 1fr;
+    }
+  }
+}

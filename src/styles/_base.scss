@@ -1,0 +1,46 @@
+@use 'tokens' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: $font-sans;
+  background:
+    radial-gradient(circle at top left, rgba($color-highlight, 0.75), transparent 28%),
+    linear-gradient(180deg, #f6f1e9 0%, #f8f4ee 45%, #f4eee6 100%);
+  color: $color-text;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(calc(100% - 2rem), $container-width);
+  margin-inline: auto;
+}
+
+.section-shell {
+  padding: 2rem 0 4rem;
+}
+
+.page-frame {
+  min-height: 100vh;
+}

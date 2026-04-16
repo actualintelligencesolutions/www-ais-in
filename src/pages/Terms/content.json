@@ -1,0 +1,34 @@
+{
+  "seo": {
+    "title": "Terms & Conditions | Actual Intelligence Solutions",
+    "description": "Placeholder terms and conditions structure for Actual Intelligence Solutions, ready for final legal review and replacement."
+  },
+  "legal": {
+    "eyebrow": "Terms & Conditions",
+    "title": "A structured placeholder for site and service terms.",
+    "intro": "These terms are placeholder content intended to give the website the right trust-layer structure before final legal copy is available.",
+    "sections": [
+      {
+        "heading": "Use of Website",
+        "body": [
+          "Visitors may browse the website and use its information for general evaluation of Actual Intelligence Solutions and its offerings.",
+          "Any final restrictions, disclaimers, or jurisdiction-specific terms should be added during legal review."
+        ]
+      },
+      {
+        "heading": "Service Discussions",
+        "body": [
+          "Project inquiries, solution discussions, and implementation conversations do not create a formal service relationship until explicitly agreed in writing.",
+          "Specific delivery, payment, and support terms should be handled in final client agreements."
+        ]
+      },
+      {
+        "heading": "Changes to Terms",
+        "body": [
+          "This placeholder content may be updated as the business, services, and legal requirements evolve.",
+          "The structured content model allows the legal layer to scale without redesigning the page experience."
+        ]
+      }
+    ]
+  }
+}

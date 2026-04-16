@@ -1,0 +1,22 @@
+@use '../../../styles/tokens' as *;
+
+.stat-card {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  border: 1px solid rgba($color-ink, 0.08);
+  border-radius: $radius-md;
+  background: rgba($color-surface, 0.86);
+
+  strong {
+    font-family: $font-display;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+
+  span {
+    color: $color-muted;
+    font-weight: 600;
+  }
+}

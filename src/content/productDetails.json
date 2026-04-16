@@ -1,0 +1,72 @@
+{
+  "bill2qr": {
+    "seo": {
+      "title": "Bill2QR | Actual Intelligence Solutions",
+      "description": "Bill2QR is a fast billing calculator for small businesses that combines bill calculation, customer details, and instant UPI payment collection."
+    },
+    "hero": {
+      "panelTitle": "Core product features",
+      "primaryAction": {
+        "label": "Talk to Us",
+        "href": "/contact"
+      },
+      "secondaryAction": {
+        "label": "Back to Products",
+        "href": "/products"
+      }
+    },
+    "capabilities": {
+      "eyebrow": "Bill2QR features",
+      "title": "Simple billing and payment collection built for everyday business use.",
+      "description": "Bill2QR helps merchants move from calculation to payment request without extra setup, training, or complicated workflows.",
+      "items": [
+        {
+          "eyebrow": "Billing",
+          "title": "Quick calculations for daily sales without the clutter",
+          "description": "Use a clean billing calculator that keeps routine transactions fast and easy for counter staff, shop owners, and solo operators."
+        },
+        {
+          "eyebrow": "Customer details",
+          "title": "Capture the right payment details during the transaction",
+          "description": "Add the customer name and UPI ID for each bill so payment collection feels organized and ready to complete immediately."
+        },
+        {
+          "eyebrow": "Payments and sharing",
+          "title": "Open UPI apps instantly and share the bill in seconds",
+          "description": "Generate a payment request, launch apps like Google Pay, PhonePe, or Paytm, and share bill details through WhatsApp, SMS, or other apps."
+        }
+      ]
+    },
+    "useCases": {
+      "eyebrow": "Built for",
+      "title": "A strong fit for businesses that need fast billing and faster collections.",
+      "description": "Bill2QR is especially useful where speed, simplicity, and reliable payment handoff matter during everyday transactions.",
+      "items": [
+        {
+          "title": "Retail shops and small traders",
+          "description": "Ideal for businesses that want to calculate totals quickly and collect payment without switching between several apps or manual steps."
+        },
+        {
+          "title": "Service providers",
+          "description": "Helpful for operators who bill on the spot and want an easy way to add customer details before sending a payment request."
+        },
+        {
+          "title": "Freelancers and mobile businesses",
+          "description": "Useful when billing needs to stay lightweight on Android devices while still looking clear and professional to the customer."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to make billing simple, fast, and efficient?",
+      "description": "Bill2QR helps small businesses save time, reduce calculation errors, and collect payments faster with a workflow that feels natural from the first use.",
+      "primaryAction": {
+        "label": "Start a Conversation",
+        "href": "/contact"
+      },
+      "secondaryAction": {
+        "label": "Explore Products",
+        "href": "/products"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "seo": {
+    "title": "FAQ | Actual Intelligence Solutions",
+    "description": "Answers to common questions about our product direction, process, custom development support, and ideal business fit."
+  },
+  "faq": {
+    "eyebrow": "Help center",
+    "title": "Questions businesses ask before they commit to better software.",
+    "description": "This section is structured for clarity first and can later expand into a richer help center or knowledge base.",
+    "items": [
+      {
+        "question": "Are your solutions only for large teams?",
+        "answer": "No. The site and product positioning are intentionally focused on small to medium businesses that need practical digital systems without enterprise overhead."
+      },
+      {
+        "question": "Do you offer custom development?",
+        "answer": "Yes. We can support custom development where it makes sense, but the long-term model emphasizes reusable product patterns and scalable solution building."
+      },
+      {
+        "question": "Can a single business use more than one solution pillar?",
+        "answer": "Absolutely. Many businesses need a blend of automation, customer-facing platform design, and payment or integration work."
+      },
+      {
+        "question": "Will this website support more products later?",
+        "answer": "Yes. The architecture uses modular routing, reusable page sections, and content-driven rendering so new products can be added with minimal duplication."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Still deciding what kind of system your business needs?",
+    "description": "We can help clarify whether the right next step is automation, a customer-facing platform, or a payment-enabled workflow.",
+    "primaryAction": {
+      "label": "Ask a Question",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "label": "Read About Us",
+      "href": "/about"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+@use '../../../styles/tokens' as *;
+
+.pillar-grid {
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.2rem;
+  }
+
+  &__card {
+    display: grid;
+    gap: 1rem;
+    padding: 1.7rem;
+    border: 1px solid rgba($color-ink, 0.08);
+    border-radius: $radius-lg;
+    background: rgba($color-surface, 0.84);
+    box-shadow: $shadow-card;
+
+    h3,
+    p,
+    ul {
+      margin: 0;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+    }
+
+    p,
+    li {
+      color: $color-muted;
+      line-height: 1.7;
+    }
+
+    ul {
+      display: grid;
+      gap: 0.55rem;
+      padding-left: 1rem;
+    }
+
+    a {
+      color: $color-text;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  }
+
+  @media (max-width: 960px) {
+    &__items {
+      grid-template-columns: 1fr;
+    }
+  }
+}
