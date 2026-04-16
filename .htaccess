@@ -4,6 +4,9 @@ DirectoryIndex dist/index.html
   RewriteEngine On
   RewriteBase /
 
+  RewriteRule ^products/bill2qr/?$ https://bill2qr.actualintelligencesolutions.in/ [R=301,L]
+  RewriteRule ^solutions/bill2qr/?$ https://bill2qr.actualintelligencesolutions.in/ [R=301,L]
+
   RewriteRule ^dist/ - [L]
 
   RewriteCond %{REQUEST_FILENAME} -f [OR]

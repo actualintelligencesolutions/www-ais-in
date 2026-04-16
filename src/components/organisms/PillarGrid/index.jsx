@@ -23,7 +23,11 @@ const PillarGrid = ({ intro, products }) => (
                 <li key={highlight}>{highlight}</li>
               ))}
             </ul>
-            <Link to={`/products/${product.slug}`}>View product</Link>
+            {product.url ? (
+              <a href={product.url}>View product</a>
+            ) : (
+              <Link to={`/products/${product.slug}`}>View product</Link>
+            )}
           </article>
         ))}
       </div>
